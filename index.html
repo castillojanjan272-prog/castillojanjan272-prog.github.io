@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SAMTHING</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(to right,pink,lightblue);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+text-align:center;
+width:350px;
+box-shadow:0 4px 15px rgba(0,0,0,0.3);
+max-height:90vh;
+overflow-y:auto;
+position:relative;
+z-index:2;
+}
+
+h1{color:hotpink;}
+
+button{
+margin-top:10px;
+padding:10px;
+border:none;
+background:hotpink;
+color:white;
+border-radius:10px;
+cursor:pointer;
+width:100%;
+}
+
+.content{
+display:none;
+opacity:0;
+transition:opacity 1.5s ease;
+text-align:left;
+}
+
+.content.show{
+display:block;
+opacity:1;
+}
+
+img{
+width:100%;
+border-radius:10px;
+margin:10px 0;
+}
+
+#text{
+font-size:14px;
+line-height:1.6;
+white-space:pre-wrap;
+font-family:georgia, serif;
+}
+
+/* Floating hearts */
+.heart{
+position:fixed;
+top:100vh;
+font-size:20px;
+animation:float 6s linear forwards;
+color:red;
+pointer-events:none;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) scale(1);
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) scale(1.5);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 MUSIC -->
+<audio id="music" loop>
+<source src="mahika.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+<h1>✨✨SAMTHING✨✨</h1>
+<p>Hi sam!!! I have something special I want to share to you... do you want to know it?</p>
+
+<button onclick="start()">💌 YESSS 💌</button>
+<button onclick="playMusic()">🎵 Play Music</button>
+
+<div id="content" class="content">
+
+<img src="pew.jpeg">
+<img src="ge.jpeg">
+<img src="sh.jpeg">
+<img src="aaaa.jpeg">
+<img src="aaa.jpeg">
+
+<div id="text"></div>
+
+<button onclick="yes()">💖 YES</button>
+<button onclick="no()">😆 NO</button>
+
+</div>
+</div>
+
+<script>
+
+let message = "Hi sam 💖, I just want to say something to you.............. but before that, congrats TOL sa recognition👏 4 out of 4  isa ka talaga sa iniidolo at tinitingala ko✨. Isa ka sa mahusay na leader 👑 sa buong school life ko, matatawag ko na S-tier ka pag dating sa leadership🔥, sobrang bilib ako sayo 🫶. I remember nung mamimili ng leader bawat group sa research napaisip ako kung susubukan ko 🤔, and isa ka sa naalala ko, na-inspired ako sayo 🌟, that's why nag volunteer ako na mag leader sa group ko. Anyways uhmm............. HAHAHAHA 😆 I just want to say something to you 💬 I hope hindi ma ruined our friendship AND I didn't written this letter to ruined your day 😔, our friendship 🤝 and yung cof natin, and sana maging confidential itong letter 🤫 (sa ngayon) magtitiwala ako na, ako at ikaw lang MUNA ang makakabasa or makaka-alam nito. Soooooo.............. HAHAHAH 😆 ayun nga, gusto ko narin mag sorry at the same time kasi.... hindi naman dapat nangyayari to 😅, actually FIRST TIME in my school life na mangyari to, even nung elems day and jhs wala never HAHAHAHA but ngayon HAAHAHA sayo lahat nagbago sayo na sira ang sumpa, as in ngayon lang to beh 😭😂 HAHAHAHAHAHAHAHAHAHAHA so if nabasa mo nayan for sure may hint kana sa mga pinagsasasabi ko. AGAIN UULIT-ULITIN KO TO. I didn't written this letter to ruined anything sa atin or sayo or even your day or yung friendship natin, I KNOW YOU SAM..... kaya basahin mo mabuti..... SOOOOO........ BWHAHAHAHA ayun nga way back February 14th 2026 ❤️🌹 Saturday (valentine's talaga oo yes HAHAHAH 😆) I started having a feelings to you, the feeling na hindi naman dapat maramdaman 😖 and the unexpected feelings (last quarter cursed talaga😭😂) BWHAHAHAHAHAHA that's why i started calling you SAM din kasi... may SAMTHING nakong nararamdaman sayo 😊 kind a weird... yeah.. but HAHAHAHAHA i don't want to waste this opportunity , marami nakong opportunity na dapat sabihin sayo ito 😔 BUT... HAHAHAHAHA 😆 natatawa ako everytime na mag sasabi ka na yung mga friends mo is may mga manliligaw/reto or what 😭, naiinis ka kasi sabi mo na lleftout ka 😔 HAHAHAHA, I always thinking na kapag ba umamin ako sayo is di kana ma-lleftout?🤔 BWHAHAHA isa na yon sa maraming opportunity na sinabi ko, but hindi ko sinubukan 😔 kasi alam kong hindi pa yun yung tamang time para sabihin sayo lahat and alam kong hindi din yun yung time para paglaanan mo tong gantong bagay na to kasi alam kong pagod ka 😞, drained 😔, maraming pinoproblema 😣 mapa schoolworks or sa bahay nyo, madalas nagkakatampuhan pa tayo 😅 or sa cof natin 😭 kaya hindi ko muna sinabi kasi ayokong ma stress ka 😞 sa letter na ito and alam kong possible ma stress ka kung sinabi ko 😔 dahil nga sa mga nangyayari, kaya hindi ko sinubukan 💔 I will always respect and understand your priorities din sam 💖, kung sa ganong way ako nakakatulong sayo, palagi kong gagawin para sayo 🫶💯. Kaya itong araw na ito March 26, 2026 Thursday 11:11pm ⏰✨ ngayon, gusto ko sabihin sayo na GUSTO KITA SAM 💖 not just GUSTO KITA. gusto ko ulit ma experience ang magmahal 💞 or manligaw ulit sa isang tao (but I feel you're not ready for that) siguro sabihin nalang natin maka getting to know each other? Develop ng feelings? Talking stage or kung ano man yan💐. And ikaw yon sam, sayo ko gusto ma experience ulit💖, but don't get me wrong. I'm not persuading you na sagutin to agad or what 🙏. I'm not also expecting any good or bad answers coming from you 😔. I always respect you and your decision and answers sam 💯 even it is accepted or rejected 🥺. I just want you to know lang din na more than friends, classmate, bunso ang tingin ko sayo (nakikita ko pa si mama sayo😭) pero yun nga GUSTO KITA SAMANTHA ROSE BENTULAN. Hayaan mong iparamdam ko sayo yung true love, care and understanding or kung ano mang masayang bagay na gusto mong maramdaman and ma-experience😊 pero uulitin ko, hindi kita pinepressure sam, okay? Wag mo iisipin yon. Gusto ko lang i-express sayo😊 AGAIN SAMANTHA ROSE BENTULAN💕. I didn't written this letter to ruined your day 😔, our friendship 🤝 or what. wag mong hayaan ma-stress sarili mo 🥺 sa letter na to don't take it too seriously beh, I don't want to see you na s-stress para dito 😞, just imagine na pabiro or masaya ko tong sinasabi sayo 😊 and I hope we will still be friends if it is rejected, willing parin akong maging kuya or what para sayo 🫶, I know its hard to believe because youre considering me as your kuya, but kailangan kong gawin to para sa isang bagay na kinakatakutan ko.... YUN LANG SAM BWHAHAHAHAHAAH READY NAKO (READY NAKO NA GULATIN NATIN LAHAT NG MGA TAONG NATINGIN SATIN) BWHAHAHAHAHAHAHA JOKE LANG WAG MAG PA STRESS OR PRESSURE OKAY? ITS JUST A CONFESSION, NO PRESSURE, NO PERSUADING. OKAY? GOODLUCK SAM TO YOUR NEXT JOURNEY (SANA AKO KASAMA MO DYAN) CHARIZZZZ ULIT GOODLUCK BEH💞                   for last question sam..... are you ready to take this journey with me?" 
+  let i = 0;
+
+function start(){
+document.getElementById("content").classList.add("show");
+playMusic();
+typeWriter();
+createHearts();
+}
+
+function playMusic(){
+let music = document.getElementById("music");
+
+music.currentTime = 0;
+music.volume = 1;
+
+music.play().catch(()=>{
+alert("Tap the Play Music button 🎵");
+});
+}
+
+function typeWriter(){
+if(i < message.length){
+document.getElementById("text").innerHTML += message.charAt(i);
+i++;
+setTimeout(typeWriter,25);
+}
+}
+
+function yes(){
+alert("🥰 AHHHH THANK YOUUU 💖");
+}
+
+function no(){
+alert("😆 okay lang yan, friends parin tayo 💖");
+}
+
+function createHearts(){
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💖";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*15+15)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove();},6000);
+},500);
+}
+
+</script>
+
+</body>
+</html>
